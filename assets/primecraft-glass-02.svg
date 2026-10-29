@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sliding glazed doors opening to a terrace">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e7f0eb"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="1023" cy="165" r="94" fill="#d8a56b" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M265 135h582v485H265z" fill="none" stroke="#406e69" stroke-width="16"/><path d="M556 135v485" stroke="#406e69" stroke-width="12"/><circle cx="536" cy="390" r="7" fill="#d8a56b"/><rect x="288" y="170" width="172" height="428" fill="#b5ddd5" fill-opacity=".45"/><path d="M328.5 210l54.6 210" stroke="#fff" stroke-opacity=".8" stroke-width="12"/><rect x="470" y="170" width="172" height="428" fill="#b5ddd5" fill-opacity=".45"/><path d="M510.5 210l54.6 210" stroke="#fff" stroke-opacity=".8" stroke-width="12"/><rect x="652" y="170" width="172" height="428" fill="#b5ddd5" fill-opacity=".45"/><path d="M692.5 210l54.6 210" stroke="#fff" stroke-opacity=".8" stroke-width="12"/><path d="M140 635h920" stroke="#87958e" stroke-width="8"/><path d="M210 667h780" stroke="#fff" stroke-opacity=".65" stroke-width="3"/></g>
+  <path d="M72 72h95" stroke="#d8a56b" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#406e69">PRIMECRAFT  /  GLASS</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Sliding glass doors</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d8a56b">02 / 05</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Organized home repair toolkit with wrench and screwdriver">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#eceee7"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="1040" cy="165" r="90" fill="#cf855c" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M300 330h600l-50 290H350z" fill="#547060"/><path d="M340 390h520v205H340z" fill="#f5f2e9"/><path d="M380 390v-70h130v70m190 0v-70h130v70" fill="none" stroke="#547060" stroke-width="16"/><path d="m410 480 125 70m-60-100-90 95m340-75 100 80" stroke="#cf855c" stroke-width="18" stroke-linecap="round"/></g>
+  <path d="M72 72h95" stroke="#cf855c" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#547060">PRIMECRAFT  /  MAINTENANCE</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Home repair toolkit</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#cf855c">01 / 05</text>
+</svg>

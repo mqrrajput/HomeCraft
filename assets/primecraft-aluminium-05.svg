@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Contemporary aluminium entry door with sidelights">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e9edf0"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="972" cy="165" r="106" fill="#d9a95c" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M273 145h634v500H273z" fill="#556f7d"/><rect x="308" y="165" width="564" height="460" fill="#cadbe2" fill-opacity=".72"/><path d="M326 185h528v420H326z" fill="none" stroke="#f7faf9" stroke-width="9"/><path d="M496 190v420" stroke="#556f7d" stroke-width="13"/><path d="M684 190v420" stroke="#556f7d" stroke-width="13"/><path d="M837 380v75" stroke="#d9a95c" stroke-width="12"/><path d="M230 650h740" stroke="#87949a" stroke-width="8"/></g>
+  <path d="M72 72h95" stroke="#d9a95c" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#556f7d">PRIMECRAFT  /  ALUMINIUM</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Aluminium entry door</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d9a95c">05 / 05</text>
+</svg>

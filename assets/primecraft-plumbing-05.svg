@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Water supply pipework with shutoff valve and fittings">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e7eff0"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="972" cy="165" r="106" fill="#ca8a59" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M330 190v240q0 70 70 70h160q70 0 70-70V300h110q65 0 65 65v235q0 55 55 55h120" fill="none" stroke="#53747c" stroke-width="38" stroke-linecap="round"/><path d="M320 250h85m400 150h82m-230-200v95m150 250v100" stroke="#ca8a59" stroke-width="16"/><circle cx="405" cy="430" r="22" fill="#ca8a59"/><circle cx="800" cy="515" r="22" fill="#ca8a59"/><path d="M260 660h680" stroke="#8c9a9b" stroke-width="8"/></g>
+  <path d="M72 72h95" stroke="#ca8a59" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#53747c">PRIMECRAFT  /  PLUMBING</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Water line and valve service</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#ca8a59">05 / 05</text>
+</svg>

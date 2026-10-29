@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Pendant lights connected above a finished room">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f0eee3"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="1040" cy="165" r="90" fill="#d17a4f" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M600 140v100m-230-100v100m460-100v100" stroke="#65735d" stroke-width="8"/><path d="M325 240h90l-18 105q-27 36-54 0z" fill="#e2d99e" stroke="#65735d" stroke-width="8"/><path d="M345 360h50" stroke="#d17a4f" stroke-width="10"/><path d="M260 620h680" stroke="#93968a" stroke-width="8"/><path d="M300 580q160-80 300 0t300 0" fill="none" stroke="#d17a4f" stroke-width="7"/></g>
+  <path d="M72 72h95" stroke="#d17a4f" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#65735d">PRIMECRAFT  /  ELECTRICAL</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Lighting installation</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d17a4f">01 / 05</text>
+</svg>

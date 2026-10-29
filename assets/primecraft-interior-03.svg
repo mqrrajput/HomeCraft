@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Bedroom design with bed, bedside tables and soft lighting">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e9ece5"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="1006" cy="165" r="98" fill="#d98458" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M250 510h700v125H250z" fill="#526b5b"/><rect x="285" y="420" width="630" height="160" rx="12" fill="#faf8f2"/><rect x="310" y="370" width="170" height="92" rx="18" fill="#cfdbcc"/><rect x="720" y="370" width="170" height="92" rx="18" fill="#cfdbcc"/><path d="M300 635v40m600-40v40M280 290v205m640-205v205" stroke="#526b5b" stroke-width="15"/><path d="M240 675h720" stroke="#a8aa9d" stroke-width="7"/></g>
+  <path d="M72 72h95" stroke="#d98458" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#526b5b">PRIMECRAFT  /  INTERIOR</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Bedroom refresh</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d98458">03 / 05</text>
+</svg>

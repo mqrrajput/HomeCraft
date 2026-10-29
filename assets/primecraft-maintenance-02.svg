@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Property inspection checklist and maintenance tools">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#eceee7"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="1023" cy="165" r="94" fill="#cf855c" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M260 620h680" stroke="#92988f" stroke-width="8"/><path d="M380 610V300q0-85 85-85h270q85 0 85 85v310" fill="#f8f7f0" stroke="#547060" stroke-width="16"/><path d="M475 350h250v175H475z" fill="#cbd7c5"/><path d="M600 530v92m-85 0h170" stroke="#547060" stroke-width="14"/><path d="m820 330 92 70-45 58-92-70z" fill="#cf855c"/><path d="M870 435v120" stroke="#547060" stroke-width="12"/></g>
+  <path d="M72 72h95" stroke="#cf855c" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#547060">PRIMECRAFT  /  MAINTENANCE</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Property inspection</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#cf855c">02 / 05</text>
+</svg>

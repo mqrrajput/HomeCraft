@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Renovation finish samples and material schedule">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#ecece6"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="989" cy="165" r="102" fill="#d07d51" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><rect x="280" y="165" width="640" height="490" rx="8" fill="#fbfaf4" stroke="#52685c" stroke-width="12"/><path d="M330 225h260v165H330zM610 225h250v165H610zM330 420h180v180H330zM530 420h330v180H530z" fill="none" stroke="#d07d51" stroke-width="10"/><path d="M330 210h530m-260 0v195m-80 0v205m-210-205h530" stroke="#b6c3b9" stroke-width="5"/><circle cx="700" cy="500" r="28" fill="#c8d2c8"/></g>
+  <path d="M72 72h95" stroke="#d07d51" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#52685c">PRIMECRAFT  /  RENOVATION</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Finishing materials</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d07d51">04 / 05</text>
+</svg>

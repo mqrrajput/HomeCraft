@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Carpenter workbench with timber boards and hand tools">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f0e9dc"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="1023" cy="165" r="94" fill="#476459" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M220 530h760v70H220zM270 600v80m660-80v80" fill="#836442"/><path d="M280 370h640v160H280z" fill="#d8bd94"/><path d="M330 370v160m135-160v160m135-160v160m135-160v160" stroke="#836442" stroke-width="9"/><path d="M300 250q80-35 160 0t160 0t160 0M300 410q80-35 160 0t160 0t160 0M300 570q80-35 160 0t160 0t160 0" fill="none" stroke="#f1dfc2" stroke-opacity=".75" stroke-width="5"/><path d="m370 345 68-70 22 22-68 70m280-24 110-110 20 20-110 110" stroke="#476459" stroke-width="12"/></g>
+  <path d="M72 72h95" stroke="#476459" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#836442">PRIMECRAFT  /  CARPENTRY</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Workshop workbench</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#476459">02 / 05</text>
+</svg>

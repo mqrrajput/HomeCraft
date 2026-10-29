@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Renovated home entry with steps and planting">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e8ede7"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="989" cy="165" r="102" fill="#d78b62" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M250 330 600 145l350 185" fill="#536c60"/><path d="M285 330h630v305H285z" fill="#c2d0c0"/><path d="M330 380h180v165H330zM690 380h180v165H690z" fill="#c6dce0"/><path d="M330 380h180v165H330zM690 380h180v165H690z" fill="none" stroke="#f2f4ee" stroke-width="16"/><path d="M550 455h105v180H550z" fill="#d78b62"/><path d="M240 635h720" stroke="#68796e" stroke-width="9"/><circle cx="230" cy="610" r="50" fill="#83a079"/><circle cx="970" cy="602" r="57" fill="#91a782"/></g>
+  <path d="M72 72h95" stroke="#d78b62" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#536c60">PRIMECRAFT  /  EXTERIOR</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Entryway renovation</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d78b62">04 / 05</text>
+</svg>

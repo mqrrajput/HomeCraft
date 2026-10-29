@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Kitchen interior with island, cabinetry and tile backsplash">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e9ece5"/><stop offset="1" stop-color="#f8f7f1"/></linearGradient>
+    <pattern id="grain" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 51.5h52" stroke="#fff" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <path d="M0 0h1200v105H0z" fill="#fff" fill-opacity=".34"/>
+  <path d="M0 680h1200v120H0z" fill="#d4d7cf" fill-opacity=".55"/>
+  <path d="M0 680h1200" stroke="#aeb5ab" stroke-width="5"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#grain)"/>
+  <circle cx="1023" cy="165" r="94" fill="#d98458" fill-opacity=".13"/>
+  <path d="M95 635h1010" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M240 575h720v70H240zM300 645v45m600-45v45" fill="#526b5b"/><path d="M280 260h640v315H280z" fill="#faf8f2"/><rect x="320" y="300" width="230" height="145" fill="#cfdbcc"/><path d="M320 445h230v120H320zM560 400h310v165H560z" fill="#526b5b"/><path d="M570 420h290m-250 30h215" stroke="#fff" stroke-width="9"/><path d="M300 565h620v25H300z" fill="#d98458"/></g>
+  <path d="M72 72h95" stroke="#d98458" stroke-width="8"/>
+  <text x="72" y="115" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#526b5b">PRIMECRAFT  /  INTERIOR</text>
+  <text x="72" y="745" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25312b">Kitchen design plan</text>
+  <text x="1090" y="744" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d98458">02 / 05</text>
+</svg>
