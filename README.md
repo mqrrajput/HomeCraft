@@ -1,6 +1,6 @@
-# PrimeCraft Technical Services LLC
+# CasaFix Technical Services LLC
 
-A responsive, no-build website and shared review API for PrimeCraft Technical Services in the UAE.
+A responsive, no-build website and shared review API for CasaFix Technical Services in the UAE.
 
 ## Run locally
 

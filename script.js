@@ -46,7 +46,7 @@ document.querySelector("#inquiry-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const form = event.currentTarget;
   const fields = new FormData(form);
-  const subject = `PrimeCraft service inquiry: ${fields.get("service")}`;
+  const subject = `CasaFix service inquiry: ${fields.get("service")}`;
   const body = [
     `Name: ${fields.get("name")}`,
     `Phone: ${fields.get("phone")}`,
@@ -109,11 +109,11 @@ const serviceDetails = {
     photos: ["interior", "carpentry", "glass", "tile", "aluminium"],
   },
   exterior: {
-    category: "EXTERIOR DESIGN",
+    category: "OUTDOOR & EXTERIOR WORKS",
     title: "Exterior Design",
-    summary: "Refresh the outside of your property with practical, coordinated improvements.",
-    description: "We help improve the appearance and function of exterior areas through finish updates and selected renovation work, with materials and details chosen to suit the property.",
-    points: ["Facade finish updates and exterior painting coordination", "Entry, boundary and selected outdoor improvements", "Material selection and project scope planning"],
+    summary: "Outdoor renovation for terraces, balconies, villas and commercial properties in Dubai.",
+    description: "We improve outdoor areas through coordinated paving, garden, fence, gate, shade and finish work. Materials and layouts are selected for daily use, durability and the property's architectural style.",
+    points: ["Terrace, balcony and villa outdoor renovation", "Paving, interlock, garden landscaping and parking shades", "Fence, gate and exterior painting coordination"],
     photos: ["exterior", "aluminium", "renovation", "glass", "interior"],
   },
   tile: {
@@ -141,19 +141,19 @@ const serviceDetails = {
     photos: ["electrical", "maintenance", "interior", "renovation", "aluminium"],
   },
   maintenance: {
-    category: "PROPERTY CARE",
+    category: "BUILDING & HANDYMAN MAINTENANCE",
     title: "Maintenance Services",
-    summary: "Reliable help with the small repairs and regular upkeep that keep a property working.",
-    description: "From a short handyman visit to a list of maintenance tasks, we help homeowners and property managers organise routine repairs and keep track of the next items that need attention.",
-    points: ["Handyman repairs and fixture adjustments", "Villa and apartment upkeep visits", "Punch lists, minor repairs and maintenance coordination"],
+    summary: "Reliable handyman and building maintenance for urgent repairs, snagging and move-in or move-out work.",
+    description: "From a short handyman visit to a full villa maintenance list, we coordinate electrical, plumbing and general repair tasks. The scope can include pre-handover snagging, move-in preparation and tenant move-out repairs.",
+    points: ["Same-day handyman repairs and electrical or plumbing fault support", "Villa snagging, handover repairs and move-in preparation", "Move-out repairs and ongoing annual maintenance coordination"],
     photos: ["maintenance", "plumbing", "electrical", "exterior", "tile"],
   },
   renovation: {
-    category: "RENOVATION & CONSTRUCTION",
+    category: "CONSTRUCTION & RENOVATION",
     title: "Renovation & Construction",
-    summary: "A clear, manageable plan for small construction and renovation projects.",
-    description: "We help define the work, coordinate relevant trades and carry out considered improvements to residential and commercial properties. Project scope and timing are discussed before work begins.",
-    points: ["Small construction and room renovation projects", "Multi-trade coordination for selected upgrades", "Work planning, progress updates and finishing details"],
+    summary: "Civil works and renovation for villas, offices, shops and restaurants across Dubai.",
+    description: "We plan and coordinate villa extensions, office and shop renovation, restaurant fit-outs, partitioning, false ceilings, painting and finishing works. Scope, renovation cost and timing are confirmed before work begins.",
+    points: ["Villa extension, renovation and civil finishing works", "Office, shop, cafe and restaurant fit-out coordination", "Partitions, gypsum ceilings, painting and flooring upgrades"],
     photos: ["renovation", "exterior", "interior", "carpentry", "aluminium"],
   },
 };
@@ -294,7 +294,7 @@ async function loadReviews() {
     const reviews = await response.json();
     reviews.forEach((review) => reviewTrack.appendChild(createReviewCard(review)));
     emptyState.hidden = reviews.length > 0;
-    emptyState.textContent = "Be the first to share your experience with PrimeCraft.";
+    emptyState.textContent = "Be the first to share your experience with CasaFix.";
   } catch {
     emptyState.hidden = false;
     emptyState.textContent = "Reviews are temporarily unavailable. Please try again shortly.";
@@ -370,3 +370,161 @@ if ("IntersectionObserver" in window) {
 } else {
   revealElements.forEach((element) => element.classList.add("is-visible"));
 }
+
+const arabicTranslations = {
+  "Skip to content": "انتقل إلى المحتوى",
+  "Home": "الرئيسية",
+  "About Us": "من نحن",
+  "Services": "الخدمات",
+  "AMC Services": "خدمات الصيانة السنوية",
+  "Contact": "تواصل معنا",
+  "Request a quote": "اطلب عرض سعر",
+  "UAE PROPERTY & TECHNICAL SERVICES": "خدمات العقارات والصيانة في الإمارات",
+  "We Fix. We Build.": "نصلح. نبني.",
+  "From one careful repair to a complete transformation, we bring your space to life with craft, clarity and care.": "من الإصلاح الواحد إلى التحول الكامل، نحيي مساحتك بحرفية ووضوح وعناية.",
+  "Explore our services": "استكشف خدماتنا",
+  "Get a free quotation": "احصل على عرض سعر مجاني",
+  "Trusted Dubai contractor for villa renovation, interior fit-out, civil works and same-day property repairs. Free quotation and site visit available.": "مقاول موثوق في دبي لتجديد الفلل وتجهيز الداخل والأعمال المدنية وإصلاحات العقارات السريعة. تتوفر زيارة مجانية للموقع وعرض سعر مجاني.",
+  "Meet CasaFix": "تعرف على كازافيكس",
+  "BUILT AROUND YOUR SPACE": "مصمم حول مساحتك",
+  "SCROLL TO DISCOVER": "مرر للاكتشاف",
+  "THE CASAFIX APPROACH": "نهج كازافيكس",
+  "Spaces should work": "يجب أن تكون المساحات عملية",
+  "as beautifully as they ": "بقدر جمالها ",
+  "look.": "في الشكل.",
+  "CasaFix is your hands-on partner for better spaces across the UAE.": "كازافيكس هو شريكك العملي لتحسين المساحات في جميع أنحاء الإمارات.",
+  "CasaFix is a trusted building maintenance and renovation company in Dubai and across the UAE.": "كازافيكس شركة موثوقة لصيانة المباني وتجديدها في دبي وجميع أنحاء الإمارات.",
+  "We bring the right people and practical expertise together, from interior fit-outs and exterior renovation to everyday repairs. One point of contact, considered workmanship, and a finish you can feel good about.": "نجمع الخبرة والأشخاص المناسبين، من التصميم الداخلي وتجديد الواجهات إلى الإصلاحات اليومية. نقطة تواصل واحدة وجودة يمكنك الاعتماد عليها.",
+  "From villa extensions and office fit-outs to painting, waterproofing, snagging and urgent handyman repairs, we provide coordinated workmanship, clear estimates and reliable after-care.": "من تمديد الفلل وتجهيز المكاتب إلى الدهان والعزل وفحص تسليم العقار والإصلاحات الطارئة، نقدم عملاً منسقاً وتقديرات واضحة وخدمة متابعة موثوقة.",
+  "Get to know us": "تعرف علينا",
+  "Good work starts": "العمل الجيد يبدأ",
+  "with listening.": "بالإنصات.",
+  "WHAT WE DO": "ماذا نقدم",
+  "Made for the": "مصمم لأسلوب",
+  "way you live.": "حياتك.",
+  "From a single room to a full property refresh, our skilled team handles the details that make a space feel complete.": "من غرفة واحدة إلى تجديد عقار كامل، يتولى فريقنا المحترف التفاصيل التي تجعل المساحة مكتملة.",
+  "Our Dubai contractors handle villa renovation, restaurant and cafe fit-outs, office upgrades, finishing works and outdoor improvements under one team.": "يتولى مقاولونا في دبي تجديد الفلل وتجهيز المطاعم والكافيهات وتحديث المكاتب والأعمال النهائية والتحسينات الخارجية ضمن فريق واحد.",
+  "Glass Works": "أعمال الزجاج",
+  "Aluminium Works": "أعمال الألمنيوم",
+  "Carpentry & Wood Works": "النجارة والأعمال الخشبية",
+  "Interior Design": "تصميم وتجهيز داخلي",
+  "Exterior Design": "تصميم خارجي",
+  "Outdoor renovation, balcony and terrace works, paving, garden areas, fencing and parking shades.": "تجديد خارجي وأعمال الشرفات والتراسات والرصف والحدائق والأسوار ومظلات المواقف.",
+  "Tile Works": "أعمال البلاط",
+  "Plumbing & Sanitary": "السباكة والأعمال الصحية",
+  "Electrical Services": "الخدمات الكهربائية",
+  "Electrical & Plumbing Repair": "إصلاحات كهربائية وسباكة",
+  "Emergency electrical and plumbing repairs, lighting upgrades and urgent property maintenance in Dubai.": "إصلاحات طارئة للكهرباء والسباكة وترقيات الإضاءة وصيانة عاجلة للعقارات في دبي.",
+  "Maintenance Services": "خدمات الصيانة",
+  "Handyman near you, villa snagging, move-in repairs and move-out maintenance with fast, dependable support.": "خدمات صيانة منزلية قريبة منك وفحص العيوب وإصلاحات الانتقال بخدمة سريعة وموثوقة.",
+  "Renovation & Construction": "التجديد والبناء",
+  "FROM AROUND THE UAE": "من مختلف أنحاء الإمارات",
+  "Good work gets": "العمل الجيد",
+  "talked about.": "يتحدث عنه الجميع.",
+  "Customer feedback from across the UAE. Share your experience and it will appear here after submission.": "آراء العملاء في مختلف أنحاء الإمارات. شارك تجربتك وستظهر هنا بعد إرسالها.",
+  "SHARE YOUR EXPERIENCE": "شارك تجربتك",
+  "Had work done with us?": "هل نفذنا عملاً لك؟",
+  "Tell us how it went.": "أخبرنا كيف كانت التجربة.",
+  "Your feedback helps our team understand what went well and where we can improve.": "رأيك يساعد فريقنا على معرفة ما نجح وما يمكن تحسينه.",
+  "Your name": "الاسم",
+  "Name": "الاسم",
+  "Emirate": "الإمارة",
+  "Select emirate": "اختر الإمارة",
+  "Service received": "الخدمة المقدمة",
+  "Select a service": "اختر خدمة",
+  "Your rating": "تقييمك",
+  "Your review": "رأيك",
+  "Send your review": "أرسل تقييمك",
+  "I agree to display my name and review on this page.": "أوافق على عرض اسمي وتقييمي على هذه الصفحة.",
+  "Your review will be published on the website after submission.": "سيتم نشر تقييمك على الموقع بعد الإرسال.",
+  "ONGOING PEACE OF MIND": "راحة بال مستمرة",
+  "Good care.": "عناية جيدة.",
+  "All year round.": "على مدار العام.",
+  "A well-looked-after property is a better place to be.": "العقار المعني به جيداً مكان أفضل للعيش والعمل.",
+  "Our Annual Maintenance Contract services help keep your home or business running smoothly, with dependable support for routine upkeep and repairs. Tell us about your property and we’ll discuss a plan that fits.": "تساعد عقود الصيانة السنوية في الحفاظ على منزلك أو عملك بكفاءة، بدعم موثوق للصيانة والإصلاحات الدورية. أخبرنا عن عقارك وسنقترح الخطة المناسبة.",
+  "Our Annual Maintenance Contract keeps villas and commercial properties running smoothly with dependable AC and plumbing maintenance, electrical repairs and routine handover or snagging support across Dubai.": "يحافظ عقد الصيانة السنوية لدينا على تشغيل الفلل والممتلكات التجارية بكفاءة مع صيانة موثوقة للتكييف والسباكة والإصلاحات الكهربائية ودعم تسليم العقار والفحص في دبي.",
+  "Ask about AMC services": "استفسر عن الصيانة السنوية",
+  "Get a free AMC estimate": "احصل على تقدير مجاني للصيانة السنوية",
+  "LET'S GET STARTED": "لنبدأ",
+  "Tell us what": "أخبرنا ما الذي",
+  "you have ": "تريده ",
+  "in mind.": "في عقلك.",
+  "Share a few details and we’ll get back to you about your project. Prefer a quick chat? We’re one tap away.": "شاركنا بعض التفاصيل وسنتواصل معك بشأن مشروعك. تفضل محادثة سريعة؟ نحن على بعد نقرة واحدة.",
+  "Request a free quotation, estimate or site visit for renovation, fit-out or urgent repairs. Our team offers clear pricing and trusted workmanship with warranty options.": "اطلب عرض سعر مجاني أو تقديراً أو زيارة للموقع لأعمال التجديد والتجهيز أو الإصلاحات العاجلة. يقدم فريقنا تسعيراً واضحاً وحرفية موثوقة مع خيارات ضمان.",
+  "Chat with us on WhatsApp": "تواصل معنا عبر واتساب",
+  "Phone number": "رقم الهاتف",
+  "Email address": "البريد الإلكتروني",
+  "What can we help with?": "كيف يمكننا مساعدتك؟",
+  "Tell us a little more": "أخبرنا المزيد",
+  "Send your inquiry": "أرسل طلبك",
+  "Request free quote": "اطلب عرض سعر مجاني",
+  "Your email app will open with your inquiry ready to send.": "سيتم فتح تطبيق البريد مع تجهيز طلبك للإرسال.",
+  "EXPLORE": "استكشف",
+  "About us": "من نحن",
+  "Our services": "خدماتنا",
+  "AMC services": "خدمات الصيانة السنوية",
+  "GET IN TOUCH": "تواصل معنا",
+  "WhatsApp": "واتساب",
+  "Made with care in the UAE": "صُنع بعناية في الإمارات",
+  "Back to top": "العودة للأعلى",
+  "WE FIX. WE BUILD.": "نصلح. نبني.",
+  "Thoughtful solutions for better spaces, across the UAE.": "حلول مدروسة لمساحات أفضل في جميع أنحاء الإمارات.",
+  "Loading reviews...": "جارٍ تحميل التقييمات...",
+  "Be the first to share your experience with CasaFix.": "كن أول من يشارك تجربته مع كازافيكس.",
+  "Reviews are temporarily unavailable. Please try again shortly.": "التقييمات غير متاحة مؤقتاً. يرجى المحاولة مجدداً.",
+  "REVIEWS": "التقييمات",
+  "LOCATIONS ACROSS THE UAE": "مواقع في جميع أنحاء الإمارات",
+  "SERVICE DETAIL": "تفاصيل الخدمة",
+  "CASAFIX UAE": "كازافيكس الإمارات",
+  "Ask about this service": "استفسر عن هذه الخدمة",
+  "CARE THAT KEEPS YOUR PROPERTY READY": "عناية تجعل عقارك دائماً جاهزاً",
+  "Get a Free Quote": "احصل على عرض سعر مجاني",
+  "Call now": "اتصل الآن"
+};
+
+const placeholderTranslations = {
+  "How should we address you?": "كيف نخاطبك؟",
+  "you@example.com": "you@example.com",
+  "A few details about your project, property or preferred timing...": "بعض التفاصيل عن مشروعك أو عقارك أو الموعد المناسب...",
+  "Share a few words about your experience...": "شاركنا كلمات عن تجربتك..."
+};
+
+function applyLanguage(language) {
+  const isArabic = language === "ar";
+  document.documentElement.lang = isArabic ? "ar" : "en";
+  document.body.dir = isArabic ? "rtl" : "ltr";
+
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  while (walker.nextNode()) textNodes.push(walker.currentNode);
+  textNodes.forEach((node) => {
+    const original = node.textContent;
+    const english = original.trim();
+    if (isArabic && arabicTranslations[english]) {
+      node.textContent = original.replace(english, arabicTranslations[english]);
+    } else if (!isArabic) {
+      node.textContent = original;
+    }
+  });
+
+  document.querySelectorAll("input[placeholder], textarea[placeholder]").forEach((element) => {
+    const placeholder = element.getAttribute("placeholder");
+    if (isArabic && placeholderTranslations[placeholder]) element.setAttribute("placeholder", placeholderTranslations[placeholder]);
+  });
+
+  const languageButton = document.querySelector("#language-toggle");
+  const languageLabel = languageButton.querySelector(".language-label");
+  languageLabel.textContent = isArabic ? "EN" : "عربي";
+  languageButton.setAttribute("aria-label", isArabic ? "Switch to English" : "Switch to Arabic");
+  localStorage.setItem("casafix-language", language);
+}
+
+const languageToggle = document.querySelector("#language-toggle");
+languageToggle.addEventListener("click", () => {
+  const nextLanguage = document.documentElement.lang === "ar" ? "en" : "ar";
+  localStorage.setItem("casafix-language", nextLanguage);
+  window.location.reload();
+});
+
+const savedLanguage = localStorage.getItem("casafix-language") || "en";
+applyLanguage(savedLanguage);

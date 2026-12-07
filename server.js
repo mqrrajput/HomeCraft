@@ -168,7 +168,7 @@ const server = createServer((request, response) => {
 });
 
 server.listen(port, host, () => {
-  console.log(`PrimeCraft site and review API listening at http://${host}:${port}`);
+  console.log(`CasaFix site and review API listening at http://${host}:${port}`);
 });
 
 function shutdown() {
