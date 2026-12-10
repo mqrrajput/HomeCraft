@@ -237,10 +237,12 @@ body.service-dialog-fallback-open::before { position: fixed; z-index: 1000; inse
 .footer-main { display: grid; grid-template-columns: 1.5fr .8fr 1fr; gap: 9%; padding-bottom: 48px; }
 .brand-footer .brand-mark { width: 40px; height: 40px; }
 .footer-brand-block > p { max-width: 235px; margin: 18px 0 0; color: rgba(255,255,255,.6); font-size: 11px; line-height: 1.7; }
-.footer-social { display: flex; align-items: center; gap: 9px; margin-top: 18px; }
-.footer-social a { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; color: rgba(255,255,255,.78); transition: color .2s ease, border-color .2s ease, background-color .2s ease, transform .2s ease; }
+.footer-social { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-top: 18px; }
+.footer-social a { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; color: rgba(255,255,255,.78); transition: color .2s ease, border-color .2s ease, background-color .2s ease, transform .2s ease; }
 .footer-social a:hover { border-color: var(--lime); color: #1d2924; background: var(--lime); transform: translateY(-2px); }
-.footer-social svg { width: 16px; height: 16px; fill: currentColor; }
+.footer-social a:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+.footer-social svg { width: 18px; height: 18px; fill: currentColor; }
+.footer-social a:active { border-color: var(--lime); color: #1d2924; background: var(--lime); }
 .footer-column { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .footer-label { margin-bottom: 5px; color: var(--lime); font-size: 8px; font-weight: 700; }
 .footer-column a { color: rgba(255,255,255,.75); font-size: 11px; }
@@ -324,6 +326,9 @@ body.service-dialog-fallback-open::before { position: fixed; z-index: 1000; inse
   .site-footer { padding: 42px 7% calc(17px + env(safe-area-inset-bottom, 0px)); }
   .footer-main { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
   .footer-brand-block { grid-column: span 2; }
+  .footer-social { gap: 8px; }
+  .footer-social a { width: 44px; height: 44px; flex-basis: 44px; }
+  .footer-social svg { width: 20px; height: 20px; }
   .footer-bottom { align-items: flex-start; flex-wrap: wrap; gap: 12px 20px; }
   body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
   .floating-whatsapp { right: 12px; bottom: calc(82px + env(safe-area-inset-bottom, 0px)); width: 52px; height: 52px; }
