@@ -46,7 +46,7 @@ document.querySelector("#inquiry-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const form = event.currentTarget;
   const fields = new FormData(form);
-  const subject = `CasaFix service inquiry: ${fields.get("service")}`;
+  const subject = `HomeCraft service inquiry: ${fields.get("service")}`;
   const body = [
     `Name: ${fields.get("name")}`,
     `Phone: ${fields.get("phone")}`,
@@ -294,7 +294,7 @@ async function loadReviews() {
     const reviews = await response.json();
     reviews.forEach((review) => reviewTrack.appendChild(createReviewCard(review)));
     emptyState.hidden = reviews.length > 0;
-    emptyState.textContent = "Be the first to share your experience with CasaFix.";
+    emptyState.textContent = "Be the first to share your experience with HomeCraft.";
   } catch {
     emptyState.hidden = false;
     emptyState.textContent = "Reviews are temporarily unavailable. Please try again shortly.";
@@ -385,15 +385,15 @@ const arabicTranslations = {
   "Explore our services": "استكشف خدماتنا",
   "Get a free quotation": "احصل على عرض سعر مجاني",
   "Trusted Dubai contractor for villa renovation, interior fit-out, civil works and same-day property repairs. Free quotation and site visit available.": "مقاول موثوق في دبي لتجديد الفلل وتجهيز الداخل والأعمال المدنية وإصلاحات العقارات السريعة. تتوفر زيارة مجانية للموقع وعرض سعر مجاني.",
-  "Meet CasaFix": "تعرف على كازافيكس",
+  "Meet HomeCraft": "تعرف على هوم كرافت",
   "BUILT AROUND YOUR SPACE": "مصمم حول مساحتك",
   "SCROLL TO DISCOVER": "مرر للاكتشاف",
-  "THE CASAFIX APPROACH": "نهج كازافيكس",
+  "THE HOMECRAFT APPROACH": "نهج هوم كرافت",
   "Spaces should work": "يجب أن تكون المساحات عملية",
   "as beautifully as they ": "بقدر جمالها ",
   "look.": "في الشكل.",
-  "CasaFix is your hands-on partner for better spaces across the UAE.": "كازافيكس هو شريكك العملي لتحسين المساحات في جميع أنحاء الإمارات.",
-  "CasaFix is a trusted building maintenance and renovation company in Dubai and across the UAE.": "كازافيكس شركة موثوقة لصيانة المباني وتجديدها في دبي وجميع أنحاء الإمارات.",
+  "HomeCraft is your hands-on partner for better spaces across the UAE.": "هوم كرافت هو شريكك العملي لتحسين المساحات في جميع أنحاء الإمارات.",
+  "HomeCraft is a trusted building maintenance and renovation company in Dubai and across the UAE.": "هوم كرافت شركة موثوقة لصيانة المباني وتجديدها في دبي وجميع أنحاء الإمارات.",
   "We bring the right people and practical expertise together, from interior fit-outs and exterior renovation to everyday repairs. One point of contact, considered workmanship, and a finish you can feel good about.": "نجمع الخبرة والأشخاص المناسبين، من التصميم الداخلي وتجديد الواجهات إلى الإصلاحات اليومية. نقطة تواصل واحدة وجودة يمكنك الاعتماد عليها.",
   "From villa extensions and office fit-outs to painting, waterproofing, snagging and urgent handyman repairs, we provide coordinated workmanship, clear estimates and reliable after-care.": "من تمديد الفلل وتجهيز المكاتب إلى الدهان والعزل وفحص تسليم العقار والإصلاحات الطارئة، نقدم عملاً منسقاً وتقديرات واضحة وخدمة متابعة موثوقة.",
   "Get to know us": "تعرف علينا",
@@ -470,12 +470,12 @@ const arabicTranslations = {
   "WE FIX. WE BUILD.": "نصلح. نبني.",
   "Thoughtful solutions for better spaces, across the UAE.": "حلول مدروسة لمساحات أفضل في جميع أنحاء الإمارات.",
   "Loading reviews...": "جارٍ تحميل التقييمات...",
-  "Be the first to share your experience with CasaFix.": "كن أول من يشارك تجربته مع كازافيكس.",
+  "Be the first to share your experience with HomeCraft.": "كن أول من يشارك تجربته مع هوم كرافت.",
   "Reviews are temporarily unavailable. Please try again shortly.": "التقييمات غير متاحة مؤقتاً. يرجى المحاولة مجدداً.",
   "REVIEWS": "التقييمات",
   "LOCATIONS ACROSS THE UAE": "مواقع في جميع أنحاء الإمارات",
   "SERVICE DETAIL": "تفاصيل الخدمة",
-  "CASAFIX UAE": "كازافيكس الإمارات",
+  "HOMECRAFT UAE": "هوم كرافت الإمارات",
   "Ask about this service": "استفسر عن هذه الخدمة",
   "CARE THAT KEEPS YOUR PROPERTY READY": "عناية تجعل عقارك دائماً جاهزاً",
   "Get a Free Quote": "احصل على عرض سعر مجاني",
@@ -516,15 +516,15 @@ function applyLanguage(language) {
   const languageLabel = languageButton.querySelector(".language-label");
   languageLabel.textContent = isArabic ? "EN" : "عربي";
   languageButton.setAttribute("aria-label", isArabic ? "Switch to English" : "Switch to Arabic");
-  localStorage.setItem("casafix-language", language);
+  localStorage.setItem("homecraft-language", language);
 }
 
 const languageToggle = document.querySelector("#language-toggle");
 languageToggle.addEventListener("click", () => {
   const nextLanguage = document.documentElement.lang === "ar" ? "en" : "ar";
-  localStorage.setItem("casafix-language", nextLanguage);
+  localStorage.setItem("homecraft-language", nextLanguage);
   window.location.reload();
 });
 
-const savedLanguage = localStorage.getItem("casafix-language") || "en";
+const savedLanguage = localStorage.getItem("homecraft-language") || "en";
 applyLanguage(savedLanguage);

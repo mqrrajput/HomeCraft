@@ -1,4 +1,4 @@
-# CasaFix Website Instructions
+# HomeCraft Website Instructions
 
 - The site uses HTML, CSS, and JavaScript served by a dependency-free Node.js server with built-in SQLite.
 - Start locally with `npm start`; the website and review API are served at `http://localhost:3000`.
